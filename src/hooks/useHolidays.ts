@@ -1,5 +1,5 @@
 import { useMemo } from 'react';
-import type { StateName, TermName, SchoolHolidayPeriod, PublicHoliday } from '../data/types';
+import type { StateName, TermName, SchoolHolidayPeriod } from '../data/types';
 import { schoolHolidays2026, publicHolidays2026 } from '../data/holidays';
 
 export function useHolidays(selectedState: StateName, selectedTerm: TermName | 'All') {
